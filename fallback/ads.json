@@ -1,0 +1,11 @@
+[
+  {
+    "id": "fb-1",
+    "title": "Место для рекламы",
+    "description": "Добавьте свою рекламу в панели управления.",
+    "url": "https://example.com/",
+    "image": "",
+    "weight": 1,
+    "active": true
+  }
+]
