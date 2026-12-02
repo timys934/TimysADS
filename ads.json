@@ -1,19 +1,10 @@
 [
   {
-    "id": "demo-1",
-    "title": "Библиотека fastparse на Rust",
-    "description": "Быстрый и безопасный парсер JSON. 3k+ звёзд на GitHub.",
-    "url": "https://github.com/",
-    "image": "https://picsum.photos/seed/rust/200/200",
-    "weight": 1,
-    "active": true
-  },
-  {
-    "id": "demo-2",
-    "title": "Курс по Kubernetes",
-    "description": "Практический курс с нуля до продакшена. Скидка 20%.",
-    "url": "https://example.com/",
-    "image": "https://picsum.photos/seed/k8s/200/200",
+    "id": "ad_mx5zy4x9",
+    "title": "Test",
+    "description": "Test",
+    "url": "https://google.com",
+    "image": "https://google.com/logp.jpg",
     "weight": 1,
     "active": true
   }
